@@ -1,0 +1,1 @@
+This is an open-source template that you can take a print and stick it in your apartment entrance.
